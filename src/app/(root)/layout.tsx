@@ -1,6 +1,8 @@
-import { onBoardUser } from "../../modules/auth/actions";
+import { ReactNode } from "react";
+import { onBoardUser } from "@/modules/auth/actions";
+import Navbar from "@/modules/home/components/Navbar";
 
-const Layout = async({children}) => {
+const Layout = async({children}: {children: ReactNode}) => {
     await onBoardUser();
     return (
         <main className="flex flex-col min-h-screen relative overflow-x-hidden">
